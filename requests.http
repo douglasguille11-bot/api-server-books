@@ -1,0 +1,28 @@
+GET http://localhost:3000/ HTTP/1.1
+
+###
+GET http://localhost:3000/books HTTP/1.1
+
+###
+GET http://localhost:3000/books/4 HTTP/1.1
+
+###
+POST http://localhost:3000/books HTTP/1.1
+Content-Type: application/json
+
+{
+    "title":"Las Mil y una noche",
+    "author":"Rubén Dario",
+    "year":1985
+}
+
+###
+PUT http://localhost:3000/books/2 HTTP/1.1
+Content-Type: application/json
+
+{
+    "author":"Rubén Dario"
+}
+
+###
+DELETE http://localhost:3000/books/3 HTTP/1.1
