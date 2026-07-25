@@ -7,22 +7,22 @@ GET http://localhost:3000/books HTTP/1.1
 GET http://localhost:3000/books/4 HTTP/1.1
 
 ###
-POST http://localhost:3000/books HTTP/1.1
+POST https://api-server-books.onrender.com/books HTTP/1.1
 Content-Type: application/json
 
 {
-    "title":"Las Mil y una noche",
+    "title":"El si de las niñas",
     "author":"Rubén Dario",
-    "year":1985
+    "year":1980
 }
 
 ###
-PUT http://localhost:3000/books/2 HTTP/1.1
+PUT https://api-server-books.onrender.com/books/4 HTTP/1.1
 Content-Type: application/json
 
 {
-    "author":"Rubén Dario"
+    "author":"Guille Molina"
 }
 
 ###
-DELETE http://localhost:3000/books/3 HTTP/1.1
+DELETE https://api-server-books.onrender.com/books/4 HTTP/1.1
