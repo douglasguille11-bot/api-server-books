@@ -1,13 +1,13 @@
 import express from 'express'
 import fs from 'fs'
 import { json } from 'stream/consumers'
-import bodyParse from 'body-parser'
+import bodyParse from 'body-parser' //para el middleware
 
 const app=express() //crear una app o servidor
                     //que acepta solicitudes http de un cliente
 app.use(bodyParse.json())//toma el json enviado en el cuerpo
                          //de la solicitud y lo convierte a objeto javascript
-                         //y asi este disponible en req.body
+                         //y asi esté disponible en req.body
 
 //leer los datos del archivo db.json
 const readData=()=>{
